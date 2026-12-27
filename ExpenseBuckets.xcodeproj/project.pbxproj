@@ -1,0 +1,287 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8449F9E7F1C384A4E4E2A01F /* ExpenseBucketsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21604E04B0F459CBBD3C9CA2 /* ExpenseBucketsApp.swift */; };
+		7DA17B918FE0D2376C04CB1A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D9F2459ECEB2CDB4A817AD3 /* Models.swift */; };
+		6085EB54728449376D24791A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 572C6900D1B0929ED02B5C14 /* ContentView.swift */; };
+		EB960FA99D41D43003F5106C /* ExpensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85FB0CE60952BC2B351B0D4C /* ExpensesView.swift */; };
+		B31FA18E5768CDFD0010FA6F /* AddExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA4037D8D34528024786B4CD /* AddExpenseView.swift */; };
+		BAF4AE9763CBE1671484890F /* BucketsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC6C98AD09B0AF7002500B9C /* BucketsView.swift */; };
+		A5271EC183732CB0EC05A775 /* BucketDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDB74114F9ED58535D9EE954 /* BucketDetailView.swift */; };
+		786BB492CEBEFFE1115A71C9 /* AddBucketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8899ED4F97D0EC6E02BECE3B /* AddBucketView.swift */; };
+		447FCB93B515C316CAF10229 /* AddContributionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E0541DF4CB76C7DF99D5F82 /* AddContributionView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		21604E04B0F459CBBD3C9CA2 /* ExpenseBucketsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseBucketsApp.swift; sourceTree = "<group>"; };
+		3D9F2459ECEB2CDB4A817AD3 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		572C6900D1B0929ED02B5C14 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		85FB0CE60952BC2B351B0D4C /* ExpensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpensesView.swift; sourceTree = "<group>"; };
+		DA4037D8D34528024786B4CD /* AddExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddExpenseView.swift; sourceTree = "<group>"; };
+		AC6C98AD09B0AF7002500B9C /* BucketsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BucketsView.swift; sourceTree = "<group>"; };
+		BDB74114F9ED58535D9EE954 /* BucketDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BucketDetailView.swift; sourceTree = "<group>"; };
+		8899ED4F97D0EC6E02BECE3B /* AddBucketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddBucketView.swift; sourceTree = "<group>"; };
+		4E0541DF4CB76C7DF99D5F82 /* AddContributionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddContributionView.swift; sourceTree = "<group>"; };
+		E8E60866A3C506C14DF1208B /* ExpenseBuckets.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExpenseBuckets.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		85CF847B2EF8AE4F96811431 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		75764D0F34B14D572ABBE2A3 = {
+			isa = PBXGroup;
+			children = (
+				1F2A8F093425EAD7F5114B65 /* ExpenseBuckets */,
+				83EEC415A593A0B7FCF5059E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1F2A8F093425EAD7F5114B65 /* ExpenseBuckets */ = {
+			isa = PBXGroup;
+			children = (
+				21604E04B0F459CBBD3C9CA2 /* ExpenseBucketsApp.swift */,
+				3D9F2459ECEB2CDB4A817AD3 /* Models.swift */,
+				572C6900D1B0929ED02B5C14 /* ContentView.swift */,
+				85FB0CE60952BC2B351B0D4C /* ExpensesView.swift */,
+				DA4037D8D34528024786B4CD /* AddExpenseView.swift */,
+				AC6C98AD09B0AF7002500B9C /* BucketsView.swift */,
+				BDB74114F9ED58535D9EE954 /* BucketDetailView.swift */,
+				8899ED4F97D0EC6E02BECE3B /* AddBucketView.swift */,
+				4E0541DF4CB76C7DF99D5F82 /* AddContributionView.swift */,
+			);
+			path = ExpenseBuckets;
+			sourceTree = "<group>";
+		};
+		83EEC415A593A0B7FCF5059E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E8E60866A3C506C14DF1208B /* ExpenseBuckets.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		73BD74CCF1F333020644F781 /* ExpenseBuckets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FDE2152137CE2ABF38577C82 /* Build configuration list for PBXNativeTarget "ExpenseBuckets" */;
+			buildPhases = (
+				DD57071B17C5538E8567CC97 /* Sources */,
+				85CF847B2EF8AE4F96811431 /* Frameworks */,
+				CADB2CF140B5B1C38E40FAE0 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = ExpenseBuckets;
+			productName = ExpenseBuckets;
+			productReference = E8E60866A3C506C14DF1208B /* ExpenseBuckets.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		74B3719473D58C6075DDDBD5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1500;
+				LastSwiftMigration = 1500;
+				LastUpgradeCheck = 1590;
+				TargetAttributes = {
+					73BD74CCF1F333020644F781 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1CEC2509BB052FD4424E5790 /* Build configuration list for PBXProject "ExpenseBuckets" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 75764D0F34B14D572ABBE2A3;
+			productRefGroup = 83EEC415A593A0B7FCF5059E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				73BD74CCF1F333020644F781 /* ExpenseBuckets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CADB2CF140B5B1C38E40FAE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DD57071B17C5538E8567CC97 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8449F9E7F1C384A4E4E2A01F /* ExpenseBucketsApp.swift in Sources */,
+				7DA17B918FE0D2376C04CB1A /* Models.swift in Sources */,
+				6085EB54728449376D24791A /* ContentView.swift in Sources */,
+				EB960FA99D41D43003F5106C /* ExpensesView.swift in Sources */,
+				B31FA18E5768CDFD0010FA6F /* AddExpenseView.swift in Sources */,
+				BAF4AE9763CBE1671484890F /* BucketsView.swift in Sources */,
+				A5271EC183732CB0EC05A775 /* BucketDetailView.swift in Sources */,
+				786BB492CEBEFFE1115A71C9 /* AddBucketView.swift in Sources */,
+				447FCB93B515C316CAF10229 /* AddContributionView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D6B752D791E87220DBE2D88B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gkrau.ExpenseBuckets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6E9BD7E2B70D5916800F297B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gkrau.ExpenseBuckets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		['\t\t\t\tALWAYS_SEARCH_USER_PATHS = NO;', '\t\t\t\tCLANG_ENABLE_MODULES = YES;', '\t\t\t\tGCC_C_LANGUAGE_STANDARD = gnu17;', '\t\t\t\tGCC_NO_COMMON_BLOCKS = YES;', '\t\t\t\tGCC_OPTIMIZATION_LEVEL = 0;', '\t\t\t\tGCC_PREPROCESSOR_DEFINITIONS = (', '\t\t\t\t\t"DEBUG=1",', '\t\t\t\t\t"$(inherited)",', '\t\t\t\t);', '\t\t\t\tONLY_ACTIVE_ARCH = YES;', '\t\t\t\tSDKROOT = iphoneos;', '\t\t\t\tSWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;', '\t\t\t\tSWIFT_OPTIMIZATION_LEVEL = "-Onone";'] /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		['\t\t\t\tALWAYS_SEARCH_USER_PATHS = NO;', '\t\t\t\tCLANG_ENABLE_MODULES = YES;', '\t\t\t\tGCC_C_LANGUAGE_STANDARD = gnu17;', '\t\t\t\tGCC_NO_COMMON_BLOCKS = YES;', '\t\t\t\tSDKROOT = iphoneos;', '\t\t\t\tDEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";', '\t\t\t\tENABLE_NS_ASSERTIONS = NO;', '\t\t\t\tSWIFT_COMPILATION_MODE = wholemodule;', '\t\t\t\tVALIDATE_PRODUCT = YES;'] /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FDE2152137CE2ABF38577C82 /* Build configuration list for PBXNativeTarget "ExpenseBuckets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D6B752D791E87220DBE2D88B /* Debug */,
+				6E9BD7E2B70D5916800F297B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1CEC2509BB052FD4424E5790 /* Build configuration list for PBXProject "ExpenseBuckets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				['\t\t\t\tALWAYS_SEARCH_USER_PATHS = NO;', '\t\t\t\tCLANG_ENABLE_MODULES = YES;', '\t\t\t\tGCC_C_LANGUAGE_STANDARD = gnu17;', '\t\t\t\tGCC_NO_COMMON_BLOCKS = YES;', '\t\t\t\tGCC_OPTIMIZATION_LEVEL = 0;', '\t\t\t\tGCC_PREPROCESSOR_DEFINITIONS = (', '\t\t\t\t\t"DEBUG=1",', '\t\t\t\t\t"$(inherited)",', '\t\t\t\t);', '\t\t\t\tONLY_ACTIVE_ARCH = YES;', '\t\t\t\tSDKROOT = iphoneos;', '\t\t\t\tSWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;', '\t\t\t\tSWIFT_OPTIMIZATION_LEVEL = "-Onone";'] /* Debug */,
+				['\t\t\t\tALWAYS_SEARCH_USER_PATHS = NO;', '\t\t\t\tCLANG_ENABLE_MODULES = YES;', '\t\t\t\tGCC_C_LANGUAGE_STANDARD = gnu17;', '\t\t\t\tGCC_NO_COMMON_BLOCKS = YES;', '\t\t\t\tSDKROOT = iphoneos;', '\t\t\t\tDEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";', '\t\t\t\tENABLE_NS_ASSERTIONS = NO;', '\t\t\t\tSWIFT_COMPILATION_MODE = wholemodule;', '\t\t\t\tVALIDATE_PRODUCT = YES;'] /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 74B3719473D58C6075DDDBD5 /* Project object */;
+}
